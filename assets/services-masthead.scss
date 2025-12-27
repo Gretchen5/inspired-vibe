@@ -1,0 +1,117 @@
+.component--services-masthead {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 100px;
+    height: 70vh;
+    @media screen and (min-width: 1200px) {
+        height: 80vh;
+    }
+    @media screen and (min-width: 1920px) {
+        height: 70vh;
+    }
+    .curve-shape {
+        bottom: -99px;
+        left: 0;
+        right: 0;
+        img {
+            height: 100px;
+            width: 100%;
+            opacity: .85;
+        }
+    }
+    .video-masthead {
+
+        @media screen and (max-width: 992px) {
+            background-color: rgba(0,0,0,0) !important;
+        }
+        .video-container {
+            video {
+                object-fit: cover;
+                height: 70vh;
+                @media screen and (min-width: 1200px) {
+                    height: 80vh;
+                }
+                @media screen and (min-width: 1920px) {
+                    height: 70vh;
+                }
+            }
+            
+            .video-content-container {
+                position: relative;
+                z-index: 3;
+                padding-top: 62px;
+                h1 {
+                    font-size: 90px;
+                    font-weight: 200;
+                    line-height: .9;
+                    @media screen and (min-width: 992px) {
+                        font-size: 200px;
+                    }
+                    span {
+                        font-weight: 700;
+                        position: relative;
+                        &::before {
+                            content: url('https://inspiredvibe.com/wp-content/uploads/2024/09/IV-star_FINAL_2024-03.svg');
+                            display: inline-block;
+                            width: 105px;
+                            position: absolute;
+                            top: -30px;
+                            left: 240px;
+
+                            @media screen and (min-width: 992px) {
+                                top: -73px;
+                                left: 258px;
+                            }
+                        }
+                    }
+                }
+                p {
+                    font-size: 26px;
+                    font-style: italic;
+                    line-height: 1.5;
+                    @media screen and (min-width: 992px) {
+                        font-size: 32px;
+                        line-height: 1.2;
+                    }
+                    span {
+                        border-bottom: 3px solid $primary;
+                        padding-bottom: .1rem;  
+                        position: relative;
+
+                        &::after {
+                            display: none;
+                            @media screen and (min-width: 992px) {
+                                display: block;
+                                content: url('https://inspiredvibe.com/wp-content/uploads/2024/09/services-masthead-arrow.svg');
+                                left: 0;
+                                height: auto;
+                                width: 95px;
+                                position: absolute;
+                                transform: translate(220px, 10px);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+.overlay-alternate::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0);
+    opacity: .80;
+    pointer-events:none;
+    
+    @media screen and (min-width: 992px) {
+        background-color: $alternate;
+    }
+  }

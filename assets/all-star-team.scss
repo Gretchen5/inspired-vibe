@@ -1,0 +1,106 @@
+.component--all-star-team {
+    position: relative;
+    z-index: 10;
+  }
+  
+  .scrolling-images-container {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .flip-card {
+    perspective: 1000px;
+    cursor: pointer;
+    width: 100%;
+    position: relative;
+    min-width: 300px;
+    min-height: 400px;
+  }
+  
+  .flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+  }
+  
+  @media (hover: hover) {
+    .flip-card:hover .flip-inner {
+      transform: rotateY(180deg);
+    }
+  }
+  
+  .flip-card.flipped .flip-inner {
+    transform: rotateY(180deg);
+  }
+  
+  .flip-front,
+  .flip-back {
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  
+  .flip-front {
+    z-index: 2;
+    background: linear-gradient(270deg, #D9D9D9 0%, rgba(115, 115, 115, 0.5) 100%);
+  }
+  
+  .flip-front .bio-image {
+    display: block;
+    width: auto;
+    height: 100%;
+  }
+  
+  .flip-back {
+    transform: rotateY(180deg);
+    background-color: #022D41;
+    color: white;
+    z-index: 1;
+    padding: 1rem;
+    p {
+        font-size: .9rem;
+    }
+  }
+  
+  .plus-icon{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 50px;
+  }
+
+  .back-icon {
+    position: absolute;
+    bottom: 15px;
+    right: 10px;
+    width: 40px;
+  }
+  
+  .team-member-name {
+    position: relative;
+    padding-left: 50px; /* Space for the icon */
+    border: none;
+    border-bottom: 3px dotted #fff;
+    margin: 2rem 0;
+    font-size: 26px;
+  }
+  
+  .team-member-name::before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top:-25px;
+    width: 110px;
+    height: 110px;
+    background-image: url('/icons/star-icon.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: -1;
+  }
+  
+  

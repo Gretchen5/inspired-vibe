@@ -1,0 +1,23 @@
+{
+    "key": "ui_options_page_67c8ac6f0252c",
+    "title": "Blog Options",
+    "active": true,
+    "menu_order": 0,
+    "page_title": "Blog Options",
+    "menu_slug": "blog-options",
+    "parent_slug": "theme-general-settings",
+    "advanced_configuration": 0,
+    "icon_url": "",
+    "menu_title": "",
+    "position": "",
+    "redirect": false,
+    "description": "",
+    "menu_icon": [],
+    "update_button": "Update",
+    "updated_message": "Options Updated",
+    "capability": "edit_posts",
+    "data_storage": "options",
+    "post_id": "",
+    "autoload": 0,
+    "modified": 1741204681
+}

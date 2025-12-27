@@ -1,0 +1,36 @@
+.component--card-repeater {
+    .container {
+        .row {
+            .col-12 {
+                .heading-container {
+                    h2 {
+                        font-size: 42.5px;
+                        font-weight: 300;
+                        color: #022d41;
+                        span {
+                            border-bottom: 3px solid #fe424d;
+                            padding-bottom: .1rem;
+                        }
+                    }
+                    p {
+                        font-size: 21px;
+                    }
+                }
+            }
+        }
+    }
+    .dotted-line {
+        border-top: 3px dotted #7e7e7e;
+    }
+}
+
+.dotted-line-card-repeater {
+    border-top: 3px dotted #7e7e7e;
+    margin-top: 60px;
+}
+
+
+.fs-75 {
+	font-size: 75px;
+	font-family: 'Inter', sans-serif;
+}

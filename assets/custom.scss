@@ -1,0 +1,303 @@
+/* Services Masthead 2 Styles */
+
+.component--services-masthead-2 .wave-image img {
+    width: 100vw;
+    height: 340px;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+}
+
+.services-star-after {
+    position: relative;
+    &::after {
+        content: url('/wp-content/uploads/2024/09/IV-star_FINAL_2024-03.svg');
+        display: inline-block;
+        width: 100px;
+        position: absolute;
+        top: -50px;
+        right: -50px;
+    }
+}
+@media screen and (min-width: 768px) {
+    .services-star-after::after {
+        width: 200px;
+        top: -100px;
+        left: -100px;
+    }
+}
+
+.services-star-after-heading {
+    position: relative;
+    z-index: 2;
+    
+}
+
+.services-star-after-heading::after {
+        content: url('/wp-content/uploads/2024/09/IV-star_FINAL_2024-03.svg');
+        display: inline-block;
+        width: 100px;
+        position: absolute;
+        top: -50px;
+        left: -50px;
+        z-index: -1;
+}
+
+
+
+.services-masthead-container {
+    position: relative;
+    z-index: 3;
+    padding-top: 350px;
+    .dotted-line {
+        border-top: 3px dotted #7e7e7e;
+        margin: 80px 0 0;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .services-masthead-container {
+    padding-top: 200px;
+    }
+.opacity-1 {
+    opacity: 1 !important;
+}
+}
+
+
+
+/* Services Row Repeater */
+.services-row-repeater-arrow-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .services-row-repeater-arrow-list li {
+    position: relative;
+    padding-left: 3.5rem;
+    line-height: 1.2;
+    font-size: 18px;
+  }
+  
+  .services-row-repeater-arrow-list li::before {
+    content: url('https://inspiredvibe.com/wp-content/uploads/2025/08/Arrow_services.svg');
+    position: absolute;
+    left: 0;
+    width: 2.5rem;
+    height: auto;
+    display: inline-block;
+  }
+  
+
+
+
+.fs-20 {
+	font-size: 20px;
+}
+
+.fs-24 {
+	font-size: 24px;
+}
+.fs-42 {
+	font-size: clamp(32px, 5vw + 20px, 42px);
+}
+
+.fs-58 {
+    font-size: 58px;
+}
+
+.fs-70 {
+	font-size: clamp(50px, 5vw + 20px, 70px);
+}
+
+
+.service-column .dotted-line {
+    border-top: 3px dotted #7e7e7e;
+}
+
+/* About Page Allstar Team */
+
+.component--all-star-team {
+    position: relative;
+    z-index: 10;
+  }
+  
+  .scrolling-images-container {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .flip-card {
+    perspective: 1000px;
+    cursor: pointer;
+    width: 100%;
+    position: relative;
+    min-width: 300px;
+    min-height: 400px;
+  }
+  
+  .flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+  }
+  
+  @media (hover: hover) {
+    .flip-card:hover .flip-inner {
+      transform: rotateY(180deg);
+    }
+  }
+  
+  .flip-card.flipped .flip-inner {
+    transform: rotateY(180deg);
+  }
+  
+  .flip-front,
+  .flip-back {
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+  
+  .flip-front {
+    z-index: 2;
+    background: linear-gradient(270deg, #D9D9D9 0%, rgba(115, 115, 115, 0.5) 100%);
+  }
+  
+  .flip-front .bio-image {
+    display: block;
+    width: auto;
+    height: 100%;
+  }
+  
+  .flip-back {
+    transform: rotateY(180deg);
+    background-color: #022D41;
+    color: white;
+    z-index: 1;
+    padding: 1rem;
+    p {
+        font-size: .9rem;
+    }
+  }
+  
+  .plus-icon{
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 50px;
+  }
+
+  .back-icon {
+    position: absolute;
+    bottom: 15px;
+    right: 10px;
+    width: 40px;
+  }
+  
+  .team-member-name {
+    position: relative;
+    padding-left: 50px;
+    border: none;
+    border-bottom: 3px dotted #fff;
+    margin: 2rem 0;
+    font-size: 26px;
+  }
+  
+  .team-member-name::before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top:-25px;
+    width: 110px;
+    height: 110px;
+    background-image: url('https://inspiredvibe.com/wp-content/uploads/2025/08/star-icon-1.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: -1;
+  }
+  
+/* Home Page Card Repeater with Images */
+.component--card-repeater .container .row .col-12 .heading-container h2 {
+    font-size: 42.5px;
+    font-weight: 300;
+    color: #022d41;
+  }
+  
+  .component--card-repeater .container .row .col-12 .heading-container h2 span {
+    border-bottom: 3px solid #fe424d;
+    padding-bottom: .1rem;
+  }
+  
+  .component--card-repeater .container .row .col-12 .heading-container p {
+    font-size: 21px;
+  }
+  
+  .component--card-repeater .dotted-line {
+    border-top: 3px dotted #7e7e7e;
+  }
+  
+
+.dotted-line-card-repeater {
+    border-top: 3px dotted #7e7e7e;
+    margin-top: 60px;
+}
+
+
+.fs-75 {
+	font-size: 75px;
+	font-family: 'Inter', sans-serif;
+}
+
+/* Services Column Repeater */
+
+.pt-80 {
+  padding-top: 80px;
+}
+
+.wave-bg-image-mauve {
+  transform: translateY(-40%);
+}
+
+.component--column-repeater {
+  margin-bottom: -60px;
+}
+
+
+@media screen and (min-width: 768px) {
+  .component--column-repeater {
+      margin-bottom: -120px;
+  }
+}
+
+/* Services List Image Block */
+@media screen and (min-width: 992px) {
+.component--services-list-image-block {
+  transform: translateY(-10px);
+}
+}
+@media screen and (max-width: 991px) {
+    .component--services-list-image-block {
+      transform: translateY(-39px);
+    }
+    }
+
+@media screen and (min-width: 992px) {
+  .col-2-container.dotted-line {
+    border-left: 3px dotted #fff;
+    padding-left: 4rem;
+  }
+}
+@media screen and (max-width: 991px) {
+  .col-2-container.dotted-line {
+    border-top: 3px dotted #fff;
+  }
+}
+

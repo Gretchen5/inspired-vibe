@@ -1,0 +1,43 @@
+.component--content-image-block-repeater {
+    // margin-top: 130px;
+    .dotted-line-1 {
+        border-top: 3px dotted #7e7e7e;
+        margin: 0 60px 60px;
+    }
+    .dotted-line-2 {
+        border-top: 3px dotted #7e7e7e;
+        margin: 60px 60px 0;
+    }
+    .container {
+        h2 {
+            font-size: 42.5px;
+            font-weight: 300;
+            color: #022d41;
+            span {
+                border-bottom: 3px solid #fe424d;
+                padding-bottom: .1rem;
+            }
+        }
+        p {
+            font-size: 21px;
+        }
+        .flexbox-container {
+            .content-container {
+                h3 {
+                    font-size: 45px;
+                    line-height: 1.1;
+                    font-weight: 600;
+	                font-style: normal;
+                    color: $alternate;
+
+                    @media screen and (min-width: 992px) {
+                        font-size: 60px;
+                    }
+                }
+                p {
+                    font-size: 19px;
+                }
+            }
+        }
+    }
+}

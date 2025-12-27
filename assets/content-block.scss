@@ -1,0 +1,31 @@
+
+.component--content-block h2 {
+    color: #fff;
+    font-size: clamp(40px, 5vw, 65px);
+    font-weight: 300;
+    position: relative;
+    z-index: 2;
+    text-wrap: pretty;
+    line-height: 1;
+    &::after {
+        content: url('https://iv.joinfullstack.org/wp-content/uploads/2024/09/IV-star_FINAL_2024-03.svg');
+        display: inline-block;
+        width: 171px;
+        position: absolute;
+        top: 4px;
+        right: -8%;
+        z-index:-1;
+
+        @media screen and (min-width: 768px) {
+            right: -8%;
+        }
+        
+
+        // @media screen and (min-width: 1120px) {
+        //     right: -19px;
+        // }
+        @media screen and (min-width: 1400px) {
+            right: .5%;
+        }
+    }
+}

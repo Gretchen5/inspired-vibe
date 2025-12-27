@@ -1,0 +1,71 @@
+.blog-masthead {
+    margin-top: 100px;
+    .blog-hero-bg {
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: 75% center;
+        align-items: center;
+        background-color: var(--title-color);
+        .blog-hero-content {
+            padding: 150px 0;
+        }
+        
+        .blog-hero-title {
+            font-size: clamp(53.2px, 9.33vw, 113.3px); /* Increased by 33% */
+        }
+        
+        .blog-hero-text {
+            font-size: clamp(79.6px, 15.96vw, 239.4px); /* Increased by 33% */
+            font-weight: 600;
+            line-height: 0.8;
+            position: relative;
+        }
+        
+        .blog-hero-text::after {
+            content: url('https://inspiredvibe.com/wp-content/uploads/2024/09/IV-star_FINAL_2024-03.svg');
+            display: inline-block;
+            width: clamp(93.1px, 10.64vw, 159.6px); /* Increased by 33% */
+            position: absolute;
+            transform: translate(-38%, -53%);
+        }
+        
+          
+    }
+}
+
+.entry-meta {
+    font-weight: 600;
+    a {
+        color: $secondary;
+        font-weight: 600;
+        
+    }
+}
+
+.article-dotted-border {
+    border-bottom: 3px dotted #7e7e7e;
+}
+
+.single-post-hero-ht {
+    height: 450px;
+}
+
+.iv-single-post-entry-content {
+    h2 {
+        text-transform: uppercase;
+        font-size: 25px;
+        padding-top: 1.3rem;
+    }
+}
+
+.post-display-card-title a {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.post-display-heading {
+    font-family: "montserrat", sans-serif;
+    font-size: 25px;
+    color: #000;
+    font-weight: 700;
+}

@@ -1,0 +1,100 @@
+.component--about-the-owners {
+    background-color: #EEEEEE;
+   
+    h2 {
+        text-align: center;
+        color: $secondary;
+        font-size: 67px;
+        font-weight: 300;
+        font-style: normal;
+        span {
+            font-weight: 300;
+            border-bottom: 3px solid $primary;
+            padding-bottom: .1rem;  
+        }
+    }
+    .description {
+        font-size: 21px;
+        text-align: center;
+    }
+    .component-container {
+        .column-container {
+            align-items: center; 
+
+            .bio-column {
+                h3 {
+                   font-weight: 300;
+                   color: $alternate;
+                   margin-bottom: 0;
+                }
+                .bio-title {
+                    color: $secondary;
+                    font-size: 1rem;
+                    font-weight: 700;
+                }
+                .bio-about {
+                    font-size: 1rem;
+                    hyphens: auto;
+                }
+            }
+            .bio-left {
+                // margin-top: 30%;
+                @media screen and (min-width: 992px) {
+                    position: relative;
+                    transform: translate(31%, 28%);
+                }
+
+                &::before {
+                    display: none;
+                    @media screen and (min-width: 992px) {
+                        display: block;
+                        content: url('https://inspiredvibe.com/wp-content/uploads/2024/09/about-the-owners-lf.svg');
+                        left: 0;
+                        height: auto;
+                        width: 90px;
+                        position: absolute;
+                        transform: translate(130px, -110%);
+                    }
+                    @media screen and (min-width: 1100px) {
+                        transform: translate(147px, -110%);
+                    }
+                }
+            }
+            .bio-right {
+                // margin-top: 15%; 
+                @media screen and (min-width: 992px) {
+                    position: relative;
+                    transform: translate(-22%, -37%);
+                }
+
+                .bio-about {
+                    &::after {
+                        display: none;
+                        @media screen and (min-width: 992px) {
+                            display: block;
+                            content: url('https://inspiredvibe.com/wp-content/uploads/2024/09/about-the-owners-rt.svg');
+                            left: 0;
+                            height: auto;
+                            width: 90px;
+                            position: absolute;
+                            transform: translate(27px, 0);
+                        }
+                        
+                    }
+                }
+            }
+            
+        }
+
+        .cta-button-container {
+            bottom: 0px;
+            @media screen and (min-width: 992px) {
+                position: absolute;
+                bottom: -26px;
+                left: 45%;
+            }
+        }
+    }
+
+
+}

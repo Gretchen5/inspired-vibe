@@ -1,0 +1,99 @@
+.component--about-masthead {
+    background-position: center;
+    background-size: cover;
+    margin-top: 100px;
+    height: 65vh;
+    min-height: 650px;
+    @media screen and (min-width: 1200px) {
+        height: 80vh;
+    }
+    @media screen and (min-width: 1920px) {
+        height: 65vh;
+    }
+
+    .video-masthead {
+        height: 65vh;
+        @media screen and (min-width: 1200px) {
+            height: 80vh;
+        }
+        @media screen and (min-width: 1920px) {
+            height: 70vh;
+        }
+        .curve-shape {
+            display: flex;
+            align-self: start;
+            img {
+                width: 100vw;
+                height: 240px;
+                top: 0;
+                left: 0;
+                right: 0;
+                z-index: 1;
+            }
+        } 
+       
+        .video-container {
+            display: flex;
+
+            @media screen and (min-width: 992px) {
+                display: block;
+            }
+            video {
+                object-fit: cover;
+                height: 78vh;
+
+                @media screen and (min-width: 1200px) {
+                    height: 85vh;
+                }
+                @media screen and (min-width: 1920px) {
+                    height: 70vh;
+                }
+            }
+            .container {
+                .video-content-container {
+                    position: relative;
+                    z-index: 3;
+                    padding-top: 100px;
+                    h1 {
+                        font-size: 78px;
+                        font-weight: 200;
+                        line-height: .9;
+                        @media screen and (min-width: 572px) {
+                            font-size: 90px;
+                        }
+                        @media screen and (min-width: 992px) {
+                            font-size: 200px;
+                        }
+                        span {
+                            font-weight: 700;
+                            position: relative;
+                            &::before {
+                                content: url('https://inspiredvibe.com/wp-content/uploads/2024/09/IV-star_FINAL_2024-03.svg');
+                                display: inline-block;
+                                width: 105px;
+                                position: absolute;
+                                top: -100px;
+                                left: 175px;
+
+                                @media screen and (min-width: 992px) {
+                                    top: -62px;
+                                    left: -21px;
+                                }
+                            }
+                        }
+                    }
+                    p {
+                        font-size: 26px;
+                        font-style: italic;
+                        line-height: 1.2;
+                        @media screen and (min-width: 992px) {
+                            font-size: 32px;
+                        }
+                    }
+                }
+             }
+        }
+    }
+
+    
+}

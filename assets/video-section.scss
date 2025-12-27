@@ -1,0 +1,56 @@
+.component--video-section {
+    .container {
+        h2 {
+            color: #fff;
+            font-size: 60px;
+            position: relative;
+            &::after {
+                content: url('https://inspiredvibe.com/wp-content/uploads/2024/09/IV-star_FINAL_2024-03.svg');
+                display: inline-block;
+                width: 171px;
+                position: absolute;
+                top: -112px;
+                right: -90px;
+
+                @media screen and (min-width: 992px) {
+                    right: 6px;
+                }
+                
+
+                @media screen and (min-width: 1120px) {
+                    right: 100px;
+                }
+                @media screen and (min-width: 1400px) {
+                    right: 200px;
+                }
+            }
+        }
+        .content-container {
+            p {
+                color: #fff;
+            }
+            .ordered-list {
+                .number-container {
+                 p {
+                    color: $alternate;
+                    font-size: 52px;
+                 }   
+                }
+                .list-items {
+                    h3 {
+                        font-size: 25px;
+                        color: #fff;
+                        line-height: 1;
+                        font-family: "montserrat", sans-serif;
+                        font-weight: 700;
+                    }
+                    p {
+                        color: #fff;
+                        font-size: 25px;
+                        line-height: 1;
+                    }
+                }
+            }
+        }
+    }
+}

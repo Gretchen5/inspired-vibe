@@ -1,0 +1,34 @@
+.component--quote-block {
+    position: relative;
+    .top-quote {
+        display: none;
+        visibility: hidden;
+        @media screen and (min-width: 768px) {
+            display: block;
+            visibility: visible;
+            position: absolute;
+            top: 0;
+            left: 100px;
+            width: 150px;
+        }
+        @media screen and (min-width: 1200px) { 
+            width: 200px;
+        }
+    }
+    .bottom-quote {
+        display: none;
+        visibility: hidden;
+        @media screen and (min-width: 768px) {
+            display: block;
+            visibility: visible;
+            position: absolute;  
+            bottom: 0;
+            right: 100px;
+            width: 150px;
+            transform:scaleY(-1) scaleX(-1);
+        } 
+        @media screen and (min-width: 1200px) { 
+            width: 200px;
+        }
+    }
+}

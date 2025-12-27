@@ -1,0 +1,120 @@
+.component--accordion {
+    .accordion-container {
+        padding: 0 15px;
+
+        @media screen and (min-width: 992px) {
+            padding: 0;
+        }
+        .accordion-wrapper {
+            h2 {
+                font-size: 60px;
+                font-weight: 200;
+                line-height: 1;
+                color: #022d41;
+
+                @media screen and (min-width: 768px) {
+                    font-size: 75px;
+                }
+                @media screen and (min-width: 992px) {
+                    font-size: 81px;
+                }
+                span {
+                    border-bottom: 3px solid $primary;
+                   
+                }
+            }
+            .accordion {
+                // border-top: 3px dotted #7e7e7e;
+                .accordion-item {
+                    border-bottom: none !important;
+                    .accordion-header {
+                        border-bottom: 3px dotted #7e7e7e;
+                        
+                        p {
+                            font-size: 1rem;
+                            color: $gray-700;
+                            margin-bottom: 0;
+                            font-weight: bold;
+                        }
+                        .accordion-button {
+                            
+                            h3 {
+                                font-size: 39px;
+                                font-weight: 700;
+                                color: $alternate;
+                            }
+                        }
+                        .accordion-button:not(.collapsed){
+                            background-color: #fff;
+                            border: #fff;
+                        }
+                        --bs-accordion-active-bg: #fff;
+                        
+                        --bs-accordion-btn-focus-box-shadow: #fff;
+                    }
+                    .accordion-collapse {
+                        .accordion-body {
+                            .flexbox-container {
+                                div > .results {
+                                    .results-heading {
+                                        font-size: 18px;
+                                        border-bottom: 1px solid #000;
+                                        font-weight: 700;
+                                        display: inline;
+                                        padding-bottom: 5px;
+                                    }
+                                    p {
+                                        margin-bottom: 0;
+                                        span {
+                                            color: $alternate;
+                                            font-size: 29px;
+                                            font-weight: 200;
+                                            font-family: "balboa", sans-serif;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        
+    }
+    .below-accordion-container {
+        p {
+            font-size: 26px;
+            font-family: "montserrat", sans-serif;
+            font-weight: 700;
+            font-style: italic;
+        }
+    }
+}
+
+.accordion-button::after {
+    content: '';
+    background-image: url('https://inspiredvibe.com/wp-content/uploads/2024/09/accordion-plus.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 24px; /* Adjust size as needed */
+    height: 24px;
+    transform: none; /* Disable the default Bootstrap rotation */
+}
+.accordion-button:not(.collapsed)::after {
+    background-image: url('https://inspiredvibe.com/wp-content/uploads/2024/09/accordion-plus.svg'); /* Your minus sign SVG */
+    transform: rotate(45deg); /* Prevent rotation if needed */
+}
+/* When accordion is expanded, change to minus symbol */
+.accordion-button.collapsed::after {
+    background-image: url('https://inspiredvibe.com/wp-content/uploads/2024/09/accordion-plus.svg'); /* Your minus sign SVG */
+    transform: rotate(0deg); /* Prevent rotation if needed */
+}
+
+// .accordion-button::after {
+//     content: '';
+//     background-image: url('/wp-content/uploads/2023/12/accordion-plus-icon.svg');
+// }
+
+// .accordion-button:not(.collapsed)::after {
+//     background-image: url('/wp-content/uploads/2023/12/accordion-dash-icon.svg');
+// }

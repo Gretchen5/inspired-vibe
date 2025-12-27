@@ -1,0 +1,817 @@
+// Compile "main.scss" as "css/main.css"
+
+/**
+ * Import Bootstrap sources
+ * https://getbootstrap.com/docs/5.2/customize/sass
+ */
+
+// @import "../node_modules/bootstrap/scss/bootstrap"; // Include all of Bootstrap
+
+// 1. Include functions first (so you can manipulate colors, SVGs, calc, etc)
+@import '../node_modules/bootstrap/scss/functions';
+@import url("https://use.typekit.net/zkm2lwq.css");
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+// 2. Include any default variable overrides here
+
+// Options
+$enable-dark-mode: false;
+$enable-rounded: true;
+$enable-shadows: true;
+$enable-gradients: true;
+$enable-transitions: true;
+$enable-reduced-motion: true;
+$enable-grid-classes: true;
+$enable-container-classes: true;
+$enable-caret: true;
+$enable-button-pointers: true;
+$enable-rfs: true;
+$enable-validation-icons: true;
+$enable-negative-margins: true;
+$enable-deprecation-messages: true;
+$enable-important-utilities: true;
+$enable-smooth-scroll: true;
+
+$spacer: 1rem;
+
+// Grayscale vars
+$gray-100: #f8f9fa;
+$gray-200: #e9ecef;
+$gray-250: #e9dddb;
+$gray-300: #dee2e6;
+$gray-400: #ced4da;
+$gray-500: #adb5bd;
+$gray-600: #6c757d;
+$gray-700: #495057;
+$gray-800: #343a40;
+$gray-900: #212529;
+
+// Color vars
+// $primary: #bf2e33;
+$primary: #fe424d;
+$secondary: #022d41;
+$alternate: #1aa6b7;
+$btn: #fe424d;
+$blue: #074fbb;
+$indigo: #6610f2;
+$purple: #6f42c1;
+$pink: #d63384;
+$red: #dc3545;
+$orange: #fd7e14;
+$yellow: #ffc107;
+$green: #198754;
+$teal: #20c997;
+$cyan: #0cc0e4;
+
+// Fonts
+$font-family-sans-serif: "Montserrat", sans-serif;
+$font-family-serif: "Montserrat", sans-serif;
+$font-family-monospace: SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+$font-family-base: $font-family-sans-serif;
+
+$link-decoration: none;
+
+// Font Sizes
+$h1: 70px;
+$h2: 52px;
+$h3: 44px;
+$h4: 36px;
+$h5: 32px;
+
+h1 {
+	font-family: "balboa", sans-serif;
+	font-weight: 700;
+	font-style: normal;
+}
+h2 {
+	font-family: "balboa", sans-serif;
+font-weight: 700;
+font-style: normal;
+}
+
+h3, h4 {
+	font-family: "balboa", sans-serif;
+font-weight: 300;
+font-style: normal;
+}
+
+// 3. Include remainder of required Bootstrap stylesheets
+@import '../node_modules/bootstrap/scss/variables';
+@import '../node_modules/bootstrap/scss/variables-dark';
+
+// 4. Include any default map overrides here
+
+// 5. Include remainder of required parts
+@import '../node_modules/bootstrap/scss/maps';
+@import '../node_modules/bootstrap/scss/mixins';
+@import '../node_modules/bootstrap/scss/root';
+
+// 6. Optionally include any other parts as needed: Uncomment components to reduce the filesize
+@import '../node_modules/bootstrap/scss/utilities';
+@import '../node_modules/bootstrap/scss/reboot';
+@import '../node_modules/bootstrap/scss/type';
+@import '../node_modules/bootstrap/scss/images';
+@import '../node_modules/bootstrap/scss/containers';
+@import '../node_modules/bootstrap/scss/grid';
+@import '../node_modules/bootstrap/scss/tables';
+@import '../node_modules/bootstrap/scss/forms';
+@import '../node_modules/bootstrap/scss/buttons';
+@import '../node_modules/bootstrap/scss/transitions';
+@import '../node_modules/bootstrap/scss/dropdown';
+@import '../node_modules/bootstrap/scss/button-group';
+@import '../node_modules/bootstrap/scss/nav';
+@import '../node_modules/bootstrap/scss/navbar';
+@import '../node_modules/bootstrap/scss/card';
+@import '../node_modules/bootstrap/scss/accordion';
+@import '../node_modules/bootstrap/scss/breadcrumb';
+@import '../node_modules/bootstrap/scss/pagination';
+@import '../node_modules/bootstrap/scss/badge';
+@import '../node_modules/bootstrap/scss/alert';
+@import '../node_modules/bootstrap/scss/progress';
+@import '../node_modules/bootstrap/scss/list-group';
+@import '../node_modules/bootstrap/scss/close';
+@import '../node_modules/bootstrap/scss/toasts';
+@import '../node_modules/bootstrap/scss/modal';
+@import '../node_modules/bootstrap/scss/tooltip';
+@import '../node_modules/bootstrap/scss/popover';
+@import '../node_modules/bootstrap/scss/carousel';
+@import '../node_modules/bootstrap/scss/spinners';
+@import '../node_modules/bootstrap/scss/offcanvas';
+@import '../node_modules/bootstrap/scss/helpers';
+
+// 7. Optionally include utilities API last to generate classes based on the Sass map in `_utilities.scss`
+@import '../node_modules/bootstrap/scss/utilities/api';
+
+// Page Builder
+@import 'masthead';
+@import 'roi-section';
+@import 'content-image-block-slider';
+@import 'logo-rail';
+@import 'video-section';
+@import 'about-section';
+@import 'content-image-block-repeater';
+@import 'marquee';
+@import 'about-masthead';
+@import 'about-the-owners';
+@import 'services-masthead';
+@import 'content-image-block';
+@import 'accordion';
+@import 'content-image-block';
+@import 'inspired-packages';
+@import 'text-cards';
+@import 'quote-block';
+
+@import 'header';
+@import 'buttons';
+@import 'blog';
+@import 'custom';
+
+
+/**
+ * General
+ */
+
+html, body {
+	overflow-x: hidden;
+	width: auto;
+}
+
+body {
+	font-family: "montserrat", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+	&.page-template-page-full {
+		#main {
+			max-width: 100%;
+		}
+	}
+
+	/* If WP-Adminbar is visible */
+	&.admin-bar {
+		#header.fixed-top {
+			top: var(--wp-admin--admin-bar--height);
+		}
+
+		.edit-link a {
+			color: #fff !important;
+			font-weight: normal !important;
+			text-decoration: none !important;
+
+			&::before {
+				content: '\270E';
+				display: inline-block;
+				margin-right: 5px;
+			}
+		}
+	}
+}
+
+p {
+	font-size: 1.25rem;
+}
+
+.balboa-ulight, h1, .h1 {
+	font-family: "balboa", sans-serif;
+	font-weight: 200;
+	font-style: normal;
+}
+
+.balboa-light {
+	font-family: "balboa", sans-serif;
+	font-weight: 300;
+	font-style: normal;
+	letter-spacing: 1px;
+}
+
+.balboa-bold {
+	font-family: "balboa", sans-serif;
+	font-weight: 600;
+	font-style: normal;
+}
+
+.balboa-xbold, h3, .h3 {
+	font-family: balboa, sans-serif;
+	font-weight: 700;
+	font-style: normal;
+}
+
+.balboa-medium {
+	font-family: balboa, sans-serif;
+	font-weight: 400;
+	font-style: normal;
+}
+
+.fw-body-bold {
+	font-weight: 700;
+	font-style: normal;
+}
+
+.fw-body-semibold {
+	font-weight: 500;
+	font-style: normal;
+}
+
+.fw-body-bold-italic {
+	font-weight: 700;
+	font-style: italic;
+}
+
+.fw-body-semibold-italic {
+	font-weight: 500;
+	font-style: italic;
+}
+
+
+.bg-gray-250 {
+	background-color: $gray-250;
+}
+
+.bg-gray-100 {
+	background-color: $gray-100;
+}
+
+.fs-24 {
+	font-size: 24px;
+}
+.fs-40 {
+    font-size: 40px;
+}
+
+.fs-60 {
+    font-size: 60px;
+	font-size: clamp(1.75rem, 4vw + 1rem, 3.75rem);
+}
+
+.py-80 {
+	padding-top: 80px;
+	padding-bottom: 80px;
+}
+
+.padding-top-75 {
+    padding-top: 75px;
+}
+
+
+
+
+img {
+	vertical-align: middle;
+}
+
+/**
+ * WordPress customization
+ */
+
+/* WordPress Embeds */
+
+.post-thumbnail,
+.wp-video,
+.embed-responsive {
+	margin: 5px 0;
+	width: 100% !important;
+}
+
+.post,
+.post-thumbnail {
+	img {
+		max-width: 100%;
+		height: auto;
+	}
+}
+
+/* Header */
+
+#header {
+	.search-form {
+		min-width: 250px;
+	}
+}
+
+.navbar-brand {
+	img {
+		height: 40px;
+	}
+}
+
+.navbar-static-top {
+	margin-bottom: $grid-gutter-width;
+}
+
+/* Main */
+
+#main {
+	margin-top: $spacer;
+}
+
+/* Footer */
+
+#footer {
+	background-color: #fff;
+
+	p {
+		margin-top: 10px;
+		font-size: 1rem;
+	}
+
+	.menu-item {
+		a {
+			&[aria-current='page'] {
+				color: $link-hover-color;
+			}
+		}
+	}
+}
+
+/* Sidebar */
+
+.widget-area {
+	ul {
+		list-style: none;
+		padding: 0;
+	}
+}
+
+/* Author */
+
+.author-avatar {
+	.avatar {
+		width: 64px;
+		height: auto;
+	}
+}
+
+.author-info {
+	margin: 40px 0;
+
+	h2,
+	h3 {
+		margin-top: 0;
+	}
+}
+
+/* Posts */
+
+.sticky {
+	.card {
+		background-color: $gray-100;
+	}
+}
+
+.entry-meta {
+	font-size: small;
+	margin-top: ($grid-gutter-width * 0.5);
+}
+
+.single {
+	.entry-content,
+	.post-navigation,
+	#comments-title {
+		margin: $grid-gutter-width 0;
+	}
+}
+
+#comments {
+	margin-top: $grid-gutter-width;
+}
+
+.comment-meta {
+	height: 40px;
+}
+
+.comment-reply-title {
+	margin: $grid-gutter-width 0 ($grid-gutter-width * 0.5);
+}
+
+.commentlist {
+	list-style: none;
+	margin: 0 auto;
+	width: 68.9%;
+
+	> li.comment {
+		margin: 0 0 1.625em;
+		padding: 1.625em;
+		position: relative;
+	}
+
+	.children {
+		list-style: none;
+		margin-top: $grid-gutter-width;
+
+		> li.comment {
+			border-top: 1px solid $gray-300;
+			padding-top: $grid-gutter-width;
+			position: relative;
+		}
+	}
+
+	.avatar {
+		width: 64px;
+		height: 64px;
+		border-radius: 50%;
+		box-shadow: 0 1px 2px $gray-600;
+		padding: 0;
+		position: absolute;
+		top: 0;
+		left: -102px;
+	}
+}
+
+/* WordPress Blocks */
+
+// Buttons
+
+.wp-block-button {
+	&.is-style-outline {
+		.wp-block-button__link {
+			@extend .btn;
+			@extend .btn-outline-primary;
+		}
+	}
+
+	&.btn-lg {
+		.wp-block-button__link {
+			@extend .btn-lg;
+		}
+	}
+	&.btn-sm {
+		.wp-block-button__link {
+			@extend .btn-sm;
+		}
+	}
+
+	.wp-block-button__link {
+		@extend .btn;
+		@extend .btn-primary;
+		text-decoration: none;
+	}
+}
+
+// Table
+
+.wp-block-table {
+	td,
+	th {
+		border: inherit;
+	}
+
+	table {
+		@extend .table;
+	}
+}
+
+// Image, Media and Text
+
+.wp-block-image,
+.wp-block-media-text__media {
+	img,
+	video {
+		height: auto;
+	}
+}
+
+/**
+ * Responsive Design using "mixins/_breakpoints.scss"
+ */
+
+@media (max-width: breakpoint-max(sm)) {
+	#sidebar {
+		margin-top: 60px;
+	}
+}
+
+/**
+ * CUSTOM STYLES BELOW
+ */
+
+ .section {
+	padding: 60px 0;
+
+	@media screen and (min-width: 992px) {
+		padding: 80px 0;
+	}
+ }
+
+  .section-lg {
+	padding: 85px 0;
+
+	@media screen and (min-width: 992px) {
+		padding: 120px 0;
+	}
+ }
+
+.text-primary {
+	color: $primary !important;
+}
+
+.text-secondary {
+	color: $secondary !important;
+}
+
+.text-alternate {
+	color: $alternate !important;
+}
+
+.iv-btn {
+	background-color: $btn;
+	border: 1px solid $btn;
+	color: white;
+	text-transform: uppercase;
+	font-weight: 500;
+	border-radius: 6px;
+	padding: 7px 20px;
+	transition: all .2s ease-in-out;
+
+	&:hover {
+		background-color: $primary;
+		border: 1px solid white;
+	}
+
+	&:focus {
+		outline: 2px dotted white;
+	}
+}
+
+// .navbar>.container {
+// 	@media screen and (max-width: 767.5px) {
+// 		padding: 0;
+// 	}
+// }
+.navbar-nav {
+	@media screen and (max-width: 767.5px) {
+		background-color: white;
+		margin-top: 10px;
+		padding: 10px 40px 10px 10px;
+		width: 95%;
+		margin: 0 auto;
+		box-shadow: 0 5px 15px -7px rgba(0,0,0,.24);
+		border-radius: 7px;
+	}
+}
+
+.navbar-nav .nav-link {
+	text-transform: uppercase;
+	font-weight: 500;
+ }
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show {
+	color: $primary;
+	font-weight: 600;
+}
+
+.navbar-toggler {
+	padding: 10px;
+	color: white;
+	background-color: $alternate;
+	border: 1px solid $primary;
+
+	.navbar-toggler-fa {
+		display: flex !important;
+		justify-content: center;
+		align-items: center;
+	}
+}
+
+/**
+ * SCROLLING IMAGES
+ */
+// Main section styling
+.scrolling-images-section {
+  .container {
+    .heading-wrapper {
+      margin-bottom: 50px;
+      
+      h2 {
+				color: $alternate;
+				text-transform: uppercase;
+        font-size: 52px;
+        margin-bottom: 10px;
+
+				span {
+					font-weight: bold;
+					border-bottom: 2px solid $primary;
+				}
+      }
+
+      p {
+        font-size: 22px;
+        color: #666;
+        margin-bottom: 40px;
+      }
+
+			.image-relative-container {
+				img {
+					position: absolute;
+					z-index: 99;
+					bottom: 0;
+					transform: rotate(-10deg) translate(-15%, 40%);
+				}
+			}
+    }
+
+    .image-row {
+      overflow: hidden;
+      margin-bottom: 40px;
+
+      .scrolling-images {
+        display: flex;
+        animation: scroll-right 20s linear infinite;
+        
+        img {
+          width: 100%;
+          height: 250px;
+          margin-right: 40px;
+          object-fit: cover;
+
+					@media screen and (min-width: 768px) {
+						height: 450px;
+					}
+        }
+      }
+
+      &.two {
+        .scrolling-images {
+          animation: scroll-left 60s linear infinite;
+        }
+      }
+    }
+
+		.below-slider-section {
+			p {
+				font-size: 22px;
+				color: $secondary;
+				font-weight: bold;
+				font-style: italic;
+				margin-bottom: 40px;
+			}
+		}
+  }
+}
+
+// Keyframes for the top row (scrolling right)
+@keyframes scroll-right {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+// Keyframes for the bottom row (scrolling left)
+@keyframes scroll-left {
+  0% {
+    transform: translateX(-500%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/**
+ * FOOTER STYLES
+ */
+
+.free-guide {
+	.free-guide-wrapper {
+		h4 {
+			font-size: 36px;
+			text-transform: uppercase;
+		}
+		h2 {
+			text-transform: uppercase;
+			font-size: 52px;
+			font-weight: 200;
+			line-height: 1;
+			@media screen and (min-width: 992px) {
+				font-size: 72px;
+			}
+			span {
+				font-size: 65px;
+				font-weight: bold;
+				@media screen and (min-width: 992px) {
+					font-size: 85px;
+				}
+			}
+		}
+		p {
+			font-size: 18px;
+			@media screen and (min-width: 992px) {
+				font-size: 22px;
+			}
+		}
+	}
+}
+
+.call-to-action {
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-position: center;
+	position: relative;
+	z-index: 0;
+
+	.cta-overlay {
+		position: absolute;
+		z-index: 1;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background-color: rgba(0,0,0,.4);
+	}
+	.call-to-action-wrapper {
+		position: relative;
+		z-index: 2;
+		h2 {
+			text-transform: uppercase;
+			font-size: 80px;
+			@media screen and (min-width: 992px) {
+				font-size: 100px;
+			}
+		}
+		p {
+			font-size: 18px;
+			@media screen and (min-width: 992px) {
+				font-size: 22px;
+			}
+		}
+	}
+}
+
+
+.footer-area {
+	.content-area-wrapper {
+		max-width: 475px;
+	}
+	.contact-box {
+		.social-box {
+			padding-bottom: 30px;
+			a {
+				padding: 7px;
+				margin-right: 5px;
+				border: 1px solid white;
+				border-radius: 5px;
+				line-height: 1;
+				transition: all .2s ease-in-out;
+				.fa-brands {
+					color: white;
+					font-size: 20px;
+					line-height: 1;
+					position: relative;
+					top: 2px;
+					transition: all .2s ease-in-out;
+				}
+
+				&:last-of-type {
+					margin-right: 0;
+				}
+
+				&:hover {
+					border: 1px solid $primary;
+
+					.fa-brands {
+						color: $primary;
+					}
+				}
+			}
+		}
+	}
+}
